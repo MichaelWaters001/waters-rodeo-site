@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laterals: Support</title>
+<style>
+  body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 40rem;
+         margin: 2rem auto; padding: 0 1rem; color: #1b1f23; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+</style>
+</head>
+<body>
+<h1>Laterals support</h1>
+<p>Laterals is a pipe saddle calculator for laying out lateral and tee
+cuts. It works fully offline on iPhone, iPad and Android.</p>
+
+<h2>Contact</h2>
+<p>Questions, bug reports or ideas: email
+<span id="mail">support at waters dot rodeo</span>.
+Please include your phone model and the pipe sizes and angle you used.</p>
+
+<h2>Common questions</h2>
+<p><b>Cutback is measured from where?</b> From the long point (the square end
+of the branch), at each layout line around the pipe.</p>
+<p><b>Wrap template or inside fit?</b> Wrap template uses the branch OD and
+is for marking with a wrap-around. Inside fit uses the branch ID, the way the
+Pipe Fitter's Blue Book tables are cut.</p>
+<p><b>Does it need internet?</b> No. Nothing is collected or sent.</p>
+
+<p><a href="/laterals/privacy/">Privacy policy</a></p>
+
+<script>
+  var u = ['sup','port'].join(''), d = ['waters','rodeo'].join('.');
+  var a = document.createElement('a');
+  a.href = 'mailto:' + u + '@' + d + '?subject=Laterals';
+  a.textContent = u + '@' + d;
+  var m = document.getElementById('mail'); m.textContent = ''; m.appendChild(a);
+</script>
+</body>
+</html>
