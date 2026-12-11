@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rolling Offsets: Support</title>
+<style>
+  body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 40rem;
+         margin: 2rem auto; padding: 0 1rem; color: #1b1f23; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+</style>
+</head>
+<body>
+<h1>Rolling Offsets support</h1>
+<p>Rolling Offsets (&ldquo;Rolling&rdquo; on your home screen) is a rolling
+pipe offset calculator for butt-weld elbows. It works fully offline on
+iPhone, iPad and Android.</p>
+
+<h2>Contact</h2>
+<p>Questions, bug reports or ideas: email
+<span id="mail">support at waters dot rodeo</span>.
+Please include your phone model and the rise, roll, angle (or run or
+travel), pipe size and fittings you used.</p>
+
+<h2>Common questions</h2>
+<p><b>What are rise, roll and true offset?</b> Looking down the line, the
+rise is how far the line moves up and the roll is how far it moves sideways,
+both center to center. The true offset is the straight distance between the
+two lines: the square root of rise&sup2; + roll&sup2;.</p>
+<p><b>What do Angle, Run and Travel at the top do?</b> They pick what you
+already know besides the rise and roll. Know the fittings? Pick Angle. Only
+have so much room along the line? Pick Run and enter it; the app works out
+the fitting angle that fits. Measured a travel? Pick Travel. The other values
+and the cut length follow.</p>
+<p><b>What is the cut length?</b> The travel (center to center of the two
+elbows) minus the take-out of each elbow and the weld gap at each joint.</p>
+<p><b>Where do the take-outs come from?</b> For 90&deg; and 45&deg; long
+radius and 90&deg; short radius elbows, the ASME B16.9 center-to-end
+dimensions. For any other angle, including one worked out from a run or a
+travel, the elbow is treated as cut from a 90&deg;: take-out = bend radius
+&times; tan(angle &divide; 2). Pick &ldquo;None (C-C)&rdquo; to work center
+to center only.</p>
+<p><b>How far do I roll the fittings?</b> The Fitting roll card gives the
+angle off plumb, arctan(roll &divide; rise), and off level. It also gives the
+distance to measure around the outside of the pipe from the top center mark
+to the roll mark: &pi; &times; OD &times; angle &divide; 360.</p>
+<p><b>What is the standard fittings table?</b> Every common fitting angle
+(90, 60, 45, 30, 22&frac12; and 11&frac14;&deg;) worked out for your rise and
+roll, with run, travel and cut, and which ones won&rsquo;t fit. Tap a row to
+use it.</p>
+<p><b>How does the parallel lines helper work?</b> For lines in a rack all
+taking the same rolling offset, enter the spacing and whether the lines are
+side by side or stacked. Each outer line starts its offset further along by
+the part of the spacing in the plane of the offset &times; tan(angle &divide;
+2). Side by side that part is spacing &times; roll &divide; true offset;
+stacked it is spacing &times; rise &divide; true offset.</p>
+<p><b>What does &ldquo;Fittings don&rsquo;t fit&rdquo; mean?</b> The two
+elbows and weld gaps take up more than the travel. The card shows the
+smallest true offset that works and what to change: a smaller angle, a longer
+run or a longer travel.</p>
+<p><b>Does it need internet?</b> No. Nothing is collected or sent.</p>
+
+<h2>More apps</h2>
+<p><a href="/offsets/">Offsets</a>: simple and rolling offsets, from the set
+to the cut length.<br>
+<a href="/laterals/">Laterals</a>: saddle and lateral cut layouts with a
+wrap-around template.</p>
+
+<p><a href="/rolling/privacy/">Privacy policy</a> &middot; <a href="/">All apps</a></p>
+
+<script>
+  var u = ['sup','port'].join(''), d = ['waters','rodeo'].join('.');
+  var a = document.createElement('a');
+  a.href = 'mailto:' + u + '@' + d + '?subject=Rolling%20Offsets';
+  a.textContent = u + '@' + d;
+  var m = document.getElementById('mail'); m.textContent = ''; m.appendChild(a);
+</script>
+</body>
+</html>
