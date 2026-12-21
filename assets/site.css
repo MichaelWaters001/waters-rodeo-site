@@ -103,8 +103,8 @@ section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border
   .calc .shot { width: min(75%, 300px); margin: 0 auto; }
 }
 
-/* Promo videos: three portrait clips */
-.vids { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; max-width: 60rem; margin: 0 auto; }
+/* Promo videos: portrait clips */
+.vids { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; max-width: 42rem; margin: 0 auto; }
 @media (max-width: 760px) { .vids { grid-template-columns: minmax(0, 1fr); max-width: 22rem; } }
 .vid { margin: 0; }
 .vid video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: var(--radius);
